@@ -33,7 +33,8 @@
             "think_question": "为什么在遥感中，电磁波的波粒二象性对不同传感器的设计和应用有重要影响？请结合具体遥感任务解释其本质原因。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_190435_861151_波粒二象性.png"
+              "uploads\\tbimg_20260602_190435_861151_波粒二象性.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/331e663c547cf8b759c04d50f015c6b602f6cc2c00d276846aeda0f0112bf95a.png"
             ]
           },
           {
@@ -48,7 +49,8 @@
             "think_question": "在遥感观测中，为什么同一地物在不同时间或不同传感器下测得的辐射照度数值会变化？请从辐射通量、辐射出射度和辐射强度的关系角度进行推导分析。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_190503_093590_辐射度量.png"
+              "uploads\\tbimg_20260602_190503_093590_辐射度量.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/fb96e969ff4a473804f2d9296379f66e584c570d966afe73f26ce20abf2843b7.png"
             ]
           },
           {
@@ -75,7 +77,8 @@
             "think_question": "为什么在红外波段，植物叶片表现出一定的透射特性，而可见光波段则不透明，这与斯特藩-玻耳兹曼定律有何关联？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_180016_907422_斯特藩.png"
+              "uploads\\tbimg_20260602_180016_907422_斯特藩.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/5557ad3cee33b05e3360b45b1328534b21f28bd7fbf2ede8e73b28da9a568d99.png"
             ]
           },
           {
@@ -107,7 +110,8 @@
             "think_question": "为什么太阳辐射的主要能量集中在可见光和近红外波段，而地球的热辐射却主要在远红外波段，这种差异对遥感探测有何影响？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_180511_537256_太阳辐射.png"
+              "uploads\\tbimg_20260602_180511_537256_太阳辐射.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/5de09c81230b54a193306392cbf931a3d47c88884cffab3106cb046433286c91.png"
             ]
           },
           {
@@ -122,7 +126,8 @@
             "think_question": "为什么在热红外遥感中，地表温度的测量需要考虑地物的比辐射率，而太阳辐射的测量则不需要？请结合地球辐射的物理本质进行解释。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_181517_569264_地球辐射.png"
+              "uploads\\tbimg_20260602_181517_569264_地球辐射.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/5da9d93a7cc95f2903208e1383b5f858cd918db3734f8386f3203c75bfbd8eca.png"
             ]
           },
           {
@@ -137,7 +142,8 @@
             "think_question": "为什么在可见光波段大气散射对遥感影像的影响主要表现为对比度降低，而在热红外波段则以吸收为主，这种差异如何影响遥感数据的处理策略？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_190752_878485_大气概况.png"
+              "uploads\\tbimg_20260602_190752_878485_大气概况.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/6db0d2ce90f262ad973a845a32ee64507e0e5a76a0f621cf0dea6e448c24aefc.png"
             ]
           },
           {
@@ -164,7 +170,8 @@
             "think_question": "为什么在选择遥感传感器的波段时，需要考虑大气窗口的特性，而不仅仅是关注目标地物的光谱特征？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183350_476959_大气吸收.png"
+              "uploads\\tbimg_20260602_183350_476959_大气吸收.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/3dc95656ba19b93e13d8d09a656d903a4a711ce2bc09eb7b1ad9584c5ec5118f.png"
             ]
           },
           {
@@ -179,7 +186,8 @@
             "think_question": "为什么在进行大气纠正时，需要考虑太阳-目标-遥感器的几何关系，这种关系如何影响不同波段的校正效果？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_182346_303397_大气衰减.png"
+              "uploads\\tbimg_20260602_182346_303397_大气衰减.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/4114a4b73f8340bca5caf8435ba1ff15e8ca92d90fb4547d86898b574a3d4107.png"
             ]
           },
           {
@@ -217,7 +225,8 @@
             "think_question": "题目：电磁波的传播方向与电场、磁场的方向关系如何？为什么这种关系对遥感探测具有重要意义？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183606_791828_空间分辨率.png"
+              "uploads\\tbimg_20260602_183606_791828_空间分辨率.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/86e3b55f9d70ce3e0bcb69ec4d7420b76a4a18194076768a564f3a399ed9b90d.png"
             ]
           },
           {
@@ -232,7 +241,9 @@
             "think_question": "为什么高光谱分辨率的传感器能够更准确地识别地表物质，而低光谱分辨率的传感器在某些情况下反而更具优势？请结合具体应用实例进行分析。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183632_909968_光谱分辨率.png"
+              "uploads\\tbimg_20260602_183632_909968_光谱分辨率.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/b70515a358746908a41fb560b3e8b674dc9517d32dacaf3dfb807cd9cfe5dd26.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/7455427d3d3ed0e8a229bf8902c4c3e866e7cdc629a607148cade104b4d16280.png"
             ]
           },
           {
@@ -247,7 +258,8 @@
             "think_question": "为什么在监测森林火灾等快速变化的事件时，选择具有高时间分辨率的遥感数据尤为重要？请结合时间分辨率的定义及其影响因素进行分析。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183723_583107_时间分辨率.png"
+              "uploads\\tbimg_20260602_183723_583107_时间分辨率.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/3f631ef19e502df7b19899454d2312d0eb47871aab31f57e7f5da32d66d72a5d.png"
             ]
           },
           {
@@ -278,7 +290,8 @@
             "think_question": "为什么在高空间分辨率的遥感影像中，辐射分辨率可能会降低，这种权衡在实际应用中如何影响地物识别的准确性？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183800_337766_辐射分辨率.png"
+              "uploads\\tbimg_20260602_183800_337766_辐射分辨率.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/d4fbfdcedcc321dea4603ee5070f25eccdf6c8bd0e96185264a655fc8c7e5602.png"
             ]
           },
           {
@@ -293,7 +306,8 @@
             "think_question": "在实际应用中，为何高空间分辨率的遥感影像往往伴随较低的辐射分辨率？请结合辐射测量特征中的信噪比公式和光学系统特性进行推导分析。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_191145_294238_辐射特性-角度特征.png"
+              "uploads\\tbimg_20260602_191145_294238_辐射特性-角度特征.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/1e3207713fd69cf23442a646c69b748cad38376cc6687a0279f1c16ee01b015a.png"
             ]
           },
           {
@@ -325,7 +339,8 @@
             "think_question": "在遥感影像中，如何通过空间分布特征判断城市扩展模式？请结合面状目标的形状与空间关系，分析其对土地利用类型变化的指示意义。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183853_726545_空间分布特征.png"
+              "uploads\\tbimg_20260602_183853_726545_空间分布特征.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/5ce3e3fb5dcc05a2cbc706487cf6ca39cefaae98f323a49b68192c35c3d526d6.png"
             ]
           },
           {
@@ -341,7 +356,10 @@
             "textbook_image": "",
             "textbook_images": [
               "uploads\\tbimg_20260602_183926_020409_不同植物光谱曲线的比较.png",
-              "uploads\\tbimg_20260602_191212_368025_植物的光谱特征响应.png"
+              "uploads\\tbimg_20260602_191212_368025_植物的光谱特征响应.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/208c26a0900ebc4588b2401f8e6c4d18be1557f748818c09db85377475ffdaeb.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/9f27ffaf1a8f53f3989db660c327ffbced6aa94282bd9fa16754c1097fc0ff86.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/c5cc5b14323e5506f1789e70276cc5e6db3be63828506e4d866a77b041f8b04d.png"
             ]
           },
           {
@@ -356,7 +374,9 @@
             "think_question": "为什么在近红外波段土壤的反射率会随含水量增加而显著降低，这种现象对遥感监测土壤水分有何启示？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_183943_397566_湿度对土壤的影像.png"
+              "uploads\\tbimg_20260602_183943_397566_湿度对土壤的影像.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/1817abe8c93a12f3b510b80b3bedb07da06d9a10a9dcf03353b5b20b461da7c1.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/2005f59208e85f561f6de5a5631ecec5fe4992b7d9467dd7cf62daf3683efc0a.png"
             ]
           },
           {
@@ -400,7 +420,8 @@
             "think_question": "在遥感图像处理中，为什么在进行数模变换时可能会出现细节丢失现象？请结合抽样和量化过程，分析其对图像质量的影响机制。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_191636_177054_数模变换.png"
+              "uploads\\tbimg_20260602_191636_177054_数模变换.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/b9084cc53a94899e8c7960df6da9d587bf5b0c04aca5d1d691a69503a6d0c959.png"
             ]
           },
           {
@@ -427,7 +448,8 @@
             "think_question": "为什么在遥感图像显示中，伪彩色能够更有效地揭示地物特征，而真彩色虽然更接近自然视觉却可能掩盖某些信息？请结合图像显示原理和实际应用进行分析。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_191820_259372_图像显示.png"
+              "uploads\\tbimg_20260602_191820_259372_图像显示.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/7726476bb4aba61d8ecef86fcbe51ce6df632af8952e61436987c9ac204c5cd3.png"
             ]
           },
           {
@@ -486,7 +508,10 @@
               }
             ],
             "think_question": "在立体像对中，为何需要通过共线方程进行影像匹配才能实现精确的三维量测？请结合实际应用说明其必要性与挑战。",
-            "textbook_image": ""
+            "textbook_image": "",
+            "textbook_images": [
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/5200ffecc93763a139f3dd69bd902a38403edc9f3d60a83a2067142cb4d29944.png"
+            ]
           },
           {
             "title": "图像分析与专题特征提取",
@@ -540,7 +565,10 @@
             ],
             "think_question": "为什么在近红外波段植物的反射率普遍较高，这种特性如何被用于遥感中监测植被健康状况？",
             "textbook_image": "",
-            "textbook_images": []
+            "textbook_images": [
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/7262d192166f91aac6b1fc2341eb1bd17bdb21a21ee48c71c6218483795f443e.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/06bfcb0d007e0a2d786e900e331341d679d15fa302c16a09f33e5ec786cf6297.png"
+            ]
           },
           {
             "title": "数字图像镶嵌",
@@ -566,7 +594,8 @@
             "think_question": "为什么在多波段遥感图像处理中，协方差矩阵的计算对于特征提取和分类具有重要意义？请结合其数学本质和实际应用背景进行解释。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_192514_602037_直方图.png"
+              "uploads\\tbimg_20260602_192514_602037_直方图.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/789e2c58e0333012f327e8a52ece73fcaec587f26d5d7c90a8bf0f7b80c900df.png"
             ]
           }
         ]
@@ -586,7 +615,8 @@
             "think_question": "在遥感图像处理中，为什么直方图均衡化虽然能提升整体对比度，却可能在某些地物类型（如水体或云层）上导致细节丢失？请结合亮度分布特性与实际应用需求进行分析。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_192612_806794_对比度增强.png"
+              "uploads\\tbimg_20260602_192612_806794_对比度增强.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/bd826b9df8c9f904db127fac587486d41b7b40808551d71dc9e94969a87d37cf.png"
             ]
           },
           {
@@ -613,7 +643,8 @@
             "think_question": "在遥感图像处理中，为什么主成分分析能够有效去除数据冗余？请结合协方差矩阵的特征向量和方差保留原理，解释其本质原因。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_193010_909702_主成分分析.png"
+              "uploads\\tbimg_20260602_193010_909702_主成分分析.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/7633d912ae0d84ed4ba3938646944a261d0eef2d96c688f671b6d94f2f197d62.png"
             ]
           },
           {
@@ -627,7 +658,9 @@
             ],
             "think_question": "为什么在使用穗帽变换时，不同传感器的转换系数会有所不同，这种差异对土壤和植被信息的分离效果会产生怎样的影响？",
             "textbook_image": "",
-            "textbook_images": []
+            "textbook_images": [
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/2a4751a13979c7763da6a8a576bca5dc4fa481ff32aebf6f5408c576ffce68ad.png"
+            ]
           },
           {
             "title": "空间卷积",
@@ -641,7 +674,8 @@
             "think_question": "在遥感图像处理中，为何使用不同大小的卷积核会对边缘检测效果产生显著影响？请结合空间频率的特性，解释其背后的物理机制。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_193337_843622_空间卷积.png"
+              "uploads\\tbimg_20260602_193337_843622_空间卷积.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/08224ce479c1f7992b5465432c0f8a7ab2ce8e69ea2d8f69830dacb9e336c8ea.png"
             ]
           },
           {
@@ -686,7 +720,10 @@
             "textbook_image": "",
             "textbook_images": [
               "uploads\\tbimg_20260602_192109_295363_监督分类.png",
-              "uploads\\tbimg_20260602_193808_398321_平行算法示意图.png"
+              "uploads\\tbimg_20260602_193808_398321_平行算法示意图.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/754aea74ab26267f6a6ed93cf23d6444121423af10950c6384bec3a86acdd7e4.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/d066cede0af29c725e56d975f9f0fd8c39739f104700524b312e21720dc94932.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/99c9b65eeba957ff52092fc67c37659df5c3f6898f53233072620ffe9361c153.png"
             ]
           },
           {
@@ -701,7 +738,8 @@
             "think_question": "非监督分类在实际应用中常出现类别边界模糊或混合像元的问题，如何通过分析像元的光谱特征和空间分布特性，推导出导致这种现象的本质原因？",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_192141_356680_非监督分类.png"
+              "uploads\\tbimg_20260602_192141_356680_非监督分类.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/81c715658493801bfdd9ce21f65bc57220980dabf336a63c7d522b7d48f38a03.png"
             ]
           },
           {
@@ -716,7 +754,8 @@
             "think_question": "在遥感图像中，为何某些像元在模糊分类中会同时被分配到多个地物类别中，这种现象与地物光谱特征的什么特性有关？请结合实际应用场景解释其本质原因。",
             "textbook_image": "",
             "textbook_images": [
-              "uploads\\tbimg_20260602_193738_501178_模糊分类.png"
+              "uploads\\tbimg_20260602_193738_501178_模糊分类.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/3da87bf13ef8e49f95d37b59aa8b21392dc26104f23f01f3b42ff6ce697957d5.png"
             ]
           },
           {
@@ -858,7 +897,8 @@
             ],
             "think_question": "在矿产勘探中，为何某些区域的植被生长状况与地下矿化存在相关性？请结合地球化学元素迁移机制，分析这种现象的成因及其在遥感找矿中的应用价值。",
             "textbook_images": [
-              "uploads\\tbimg_20260602_202622_477526_1遥感找矿.png"
+              "uploads\\tbimg_20260602_202622_477526_1遥感找矿.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/f3df7646f4793b379944b74f91c50763f2ce8bf65e919bb22f7211a77282d008.png"
             ]
           },
           {
@@ -890,7 +930,8 @@
             ],
             "think_question": "如何在实际应用中根据景物的层次结构设计合理的分类树，以有效提升复杂地物的识别精度，并解释为何逐级分类能比一次性多类别分类更优？",
             "textbook_images": [
-              "uploads\\tbimg_20260602_202640_523404_2分层分类.png"
+              "uploads\\tbimg_20260602_202640_523404_2分层分类.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/f8d724efb91de36a8107678404a78848f9c746b9075050460c8bcbc60df25a6f.png"
             ]
           },
           {
@@ -928,7 +969,10 @@
               }
             ],
             "think_question": "为什么在高光谱遥感中，叠合光谱图能够更有效地识别地物类型，而传统多光谱图像则存在一定的局限性？请结合光谱分辨率与地物反射特性进行分析。",
-            "textbook_images": []
+            "textbook_images": [
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/4a3d97c17e2e31178a7eeecc4cba7fa62eb52b6b0ddfe1419fc53c40e6f85de9.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/bdcb5b6524484ecf818878d7b50e0e5254628a49e224095410393a13bbef17e6.png"
+            ]
           },
           {
             "title": "基于知识的分层分类",
@@ -942,7 +986,8 @@
             ],
             "think_question": "如何在实际应用中利用基于知识的分层分类方法解决复杂地物混合区域的识别难题，其核心逻辑与传统像素分类方法有何本质区别？",
             "textbook_images": [
-              "uploads\\tbimg_20260602_202813_094531_4基于知识的分层分类.png"
+              "uploads\\tbimg_20260602_202813_094531_4基于知识的分层分类.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/1c2725b2b31533ada94853273eb6ebd65ab27996468e772167347049957139bb.png"
             ]
           },
           {
@@ -986,7 +1031,8 @@
             ],
             "think_question": "在应用光谱变化向量分析方法时，为何选择欧氏距离作为变化强度的度量标准？这种选择对地物变化检测的准确性有何影响？请结合实际应用中的波段组合与地物类型变化特性进行分析。",
             "textbook_images": [
-              "uploads\\tbimg_20260602_202834_502510_5光谱变化向量分析方法.png"
+              "uploads\\tbimg_20260602_202834_502510_5光谱变化向量分析方法.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/9b357dafb0128590f57a049d72f400c6fef5b9dab107253a4cea00dbbc71218a.png"
             ]
           },
           {
@@ -1023,7 +1069,9 @@
             ],
             "think_question": "题目：电磁波的传播方向与电场、磁场的方向关系如何？为什么这种关系对遥感探测具有重要意义？",
             "textbook_images": [
-              "uploads\\tbimg_20260602_203254_439544_图像数据融合.png"
+              "uploads\\tbimg_20260602_203254_439544_图像数据融合.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/c794eeca4c4538d54e59ab69502683944138527b395cfacd8da330200dac4f9c.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/bea97578c871d9ad5165481a20b536468b12242d5c9477ae7f8bbdf060b98420.png"
             ]
           },
           {
@@ -1137,7 +1185,8 @@
             "selected_examples": [],
             "think_question": "题目：电磁波的传播方向与电场、磁场的方向关系如何？为什么这种关系对遥感探测具有重要意义？",
             "textbook_images": [
-              "uploads\\tbimg_20260602_204058_821953_1地理信息系统的基本组成.png"
+              "uploads\\tbimg_20260602_204058_821953_1地理信息系统的基本组成.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/751418c9d5a31c92a914e093d68c72136c4264075df4094d7013c51e01f08dae.png"
             ]
           }
         ]
@@ -1169,7 +1218,9 @@
             ],
             "think_question": "在遥感图像处理中，为何栅格数据结构更适合处理连续分布的地表现象，而矢量结构更适用于表达离散的地理要素？请结合具体应用案例进行分析。",
             "textbook_images": [
-              "uploads\\tbimg_20260602_204119_842049_2矢量结构.png"
+              "uploads\\tbimg_20260602_204119_842049_2矢量结构.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/1c869a4c37f717545b75955288ac63fa8da08db6953e6babc01be1d12f934a4f.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/0c02eaf1206a99fff02ca8e45ab9f796e48b0de4170258d1e92dcb2ef93ed0f3.png"
             ]
           },
           {
@@ -1179,7 +1230,9 @@
             "selected_examples": [],
             "think_question": "在实际应用中，为何GIS系统设计需要特别关注空间数据的索引与存储结构？请结合空间数据的特点，分析其对系统性能和功能实现的影响。",
             "textbook_images": [
-              "uploads\\tbimg_20260602_204217_426125_4地理信息系统设计.png"
+              "uploads\\tbimg_20260602_204217_426125_4地理信息系统设计.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/64afc45d7780f0f788e3027726fb62f6a6c4432fb1a56e7e24b61534c2d9226c.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/49dc93b6feaae23e9fbc5509bfa68da97b6ac3f7e28474522e031c93ac2ae750.png"
             ]
           },
           {
@@ -1194,7 +1247,8 @@
             ],
             "think_question": "在洪水淹没模拟中，为什么需要结合数字地形模型与降雨数据进行综合分析？请从地形对水流路径和积水分布的影响角度解释其内在机制。",
             "textbook_images": [
-              "uploads\\tbimg_20260602_204151_277874_5数字地形模型.png"
+              "uploads\\tbimg_20260602_204151_277874_5数字地形模型.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/39bf7f7a7f67aa18afe687923485a78f53d8e75564fa3c346295d7dbd39852b6.png"
             ]
           }
         ]
@@ -1327,7 +1381,9 @@
             ],
             "think_question": "题目：电磁波的传播方向与电场、磁场的方向关系如何？为什么这种关系对遥感探测具有重要意义？",
             "textbook_images": [
-              "uploads\\tbimg_20260602_204811_015223_1地表净辐射.png"
+              "uploads\\tbimg_20260602_204811_015223_1地表净辐射.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/9c0bad83c1cd5f17a6cb81e3862b814d5567eb282477a7f3c3a29795a4c2d8a5.png",
+              "https://raw.githubusercontent.com/llllll129/rs/rs-data/textbook-images/de18961bf0ddf4e775337eac2e8c79b37aa528c450ef7817240f124d5f37f8b2.png"
             ]
           },
           {
